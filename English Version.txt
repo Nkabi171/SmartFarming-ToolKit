@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Farming Toolkit</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-green-700 text-white p-4 flex justify-between items-center shadow-md">
+    <h1 class="text-2xl font-bold">SmartFarming Toolkit</h1>
+    <nav>
+      <ul class="flex gap-4">
+        <li><a href="#about" class="hover:underline">About</a></li>
+        <li><a href="#Translation" class="hover:underline">Translation</a></li>
+        <li><a href="#features" class="hover:underline">Features</a></li>
+        <li><a href="#feedback" class="hover:underline">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-cover bg-center text-center text-white py-20" style="background-image: url('https://www.smartfarmingtoolkit.online/wp-content/uploads/2025/08/4f4a1a9d7c51499e0f4d28ec5e128022-1-1024x672.jpg');">
+    <div class="bg-black/50 p-6 inline-block rounded-xl">
+      <h2 class="text-4xl font-bold mb-2">Smart Farming, Simplified</h2>
+      <p class="text-lg">Digital tools to help farmers grow more with less.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-12 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-6">About Us</h2>
+    <p class="text-center text-lg">
+      SmartFarming Toolkit is designed to bridge the digital divide for rural farmers by empowering them through accessible ICT Tools 
+      in South Africa. We provide easy-to-use guides, real-time updates, and practical tools in multiple South African languages to 
+      support better harvests and sustainable agriculture.
+    </p>
+  </section>
+
+  <!-- Translation -->
+  <section id="Translation" class="py-12 px-6 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-8">Languages</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://www.accuweather.com/#google_vignette"><h3 class="text-xl font-bold mb-2">English</h3>
+            <p>Access the English version of the SmartFarming Toolkit.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://amtrends.co.za/category/weekly-market-overview/grain-market/">     <h3 class="text-xl font-bold mb-2">Afrikaans</h3>
+            <p>Kry toegang tot die Engelse weergawe van die SmartFarming Toolkit..</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://www.farmraise.com/blog/crop-protection-pest-and-disease-management-best-practices"> <h3 class="text-xl font-bold mb-2">IsiZulu</h3>
+            <p>Ngena kwi-version yesiZulu yeSmartFarming Toolkit.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="Whatsapp Community.html"><h3 class="text-xl font-bold mb-2">Sepedi/Setswana/Sesotho</h3>
+            <p> Fihlelela phetolelo ya Seisemane ya SmartFarming Toolkit.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="Whatsapp Community.html"> <h3 class="text-xl font-bold mb-2">Venda</h3>
+            Swikelelani mbekanyamushumo ya Luisimane ya Tshishumiswa tsha SmartFraming.
+.</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Features -->
+  <section id="features" class="py-12 px-6 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-8">Features</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://www.accuweather.com/#google_vignette"><h3 class="text-xl font-bold mb-2">🌦️ Weather Forecast</h3>
+            <p>Daily local forecasts, rainfall alerts, and drought warnings.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://amtrends.co.za/category/weekly-market-overview/grain-market/">     <h3 class="text-xl font-bold mb-2">💰 Market Prices</h3>
+            <p>Check today’s crop prices at nearby markets before selling.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://www.farmraise.com/blog/crop-protection-pest-and-disease-management-best-practices"> <h3 class="text-xl font-bold mb-2">🐛 Pest & Disease ID</h3>
+            <p>Simple guides and images to help identify and treat plant issues.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="Whatsapp Community.html"><h3 class="text-xl font-bold mb-2">📖 Learning Hub</h3>
+            <p>Offline farming tips, guides, and training videos.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="Whatsapp Community.html"> <h3 class="text-xl font-bold mb-2">📱 WhatsApp Groups</h3>
+            Join local farmer communities for sharing and support.</a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="https://www.gov.za/issues/land-and-agriculture#:~:text=Contact%20the%20Department%20of%20Agriculture:%20012%20319%208495/7686/,Institutions%20of%20South%20Africa%20(Mafisa)"><h3 class="text-xl font-bold mb-2">🤝 Land and agriculture Support</h3>
+            <p>Connect to the Department of Land and Agriculture officers and experts via call or chat.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="IT Support.html"><h3 class="text-xl font-bold mb-2">🤝 IT Support</h3>
+            <p>Connect to SmartFarming Toolkit IT officers and experts via call or chat.</p></a>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <a target="_blank" href="Whatsapp Community.html"> <h3 class="text-xl font-bold mb-2">⬇️ Offline Download</h3>
+            <p>Download toolkits and guides for use without internet.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback -->
+  <section id="feedback" class="py-12 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-6">Feedback</h2>
+    <form class="bg-white shadow rounded-xl p-6 space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border rounded-lg p-3" />
+      <input type="email" placeholder="Your Email" class="w-full border rounded-lg p-3" />
+      <textarea placeholder="Your Feedback" rows="4" class="w-full border rounded-lg p-3"></textarea>
+      <button type="submit" class="bg-green-700 text-white px-6 py-3 rounded-lg hover:bg-green-800">
+        Submit
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white text-center py-6">
+    <p>&copy; 2025 Smart Farming Toolkit | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
